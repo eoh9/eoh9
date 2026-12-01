@@ -4,7 +4,7 @@
 
 **AI engineer who ships — deployed products, not prototypes.**
 
-Computer vision · NLP · Multimodal · LLM agents · On-device AI
+Computer vision · NLP · Multimodal · LLM agents · On-device AI<br/>
 AI Engineer @ GE Appliances / Haier Korea R&D · Pangyo, Korea
 
 </div>
@@ -52,7 +52,7 @@ Three things show up in everything I build.
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Models & on-device:** BERT-based NLP, image classification and segmentation, MobileSAM, TFLite / NCNN / MNN, OpenAI GPT, Google Gemini
+**Models & on-device:** BERT-based NLP, image classification and segmentation, MobileSAM, TFLite / NCNN / MNN, OpenAI GPT, Google Gemini<br/>
 **Also comfortable with:** FastAPI · Next.js · React · Flutter · Supabase · Vercel · Render · GitHub Actions
 
 ## Currently
